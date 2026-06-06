@@ -32,6 +32,7 @@ jobs:
           VALID_PASSWORD: secret_sauce
           LOCKED_USERNAME: locked_out_user
           API_BASE_URL: https://reqres.in/api
+          REQRES_API_KEY: ${{ secrets.REQRES_API_KEY }}
 
       - name: Upload HTML Report
         uses: actions/upload-artifact@v4
